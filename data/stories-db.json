@@ -1,5 +1,15 @@
 [
   {
+    "id": "heat-insurance-pays-workers-to-stay-home-when-temperatures-s",
+    "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+    "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+    "source": "Reasons to be Cheerful",
+    "category": "society",
+    "summary": "A heat insurance program in Gujarat, India compensates outdoor workers when extreme temperatures make working unsafe.",
+    "publishedAt": "2026-12-01T08:00:51.000Z",
+    "addedAt": "2026-12-02T08:33:51.953Z"
+  },
+  {
     "id": "uber-drivers-are-flocking-to-evs",
     "title": "Uber Drivers Are Flocking to EVs",
     "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
@@ -360,16 +370,6 @@
     "addedAt": "2026-11-21T17:54:08.603Z"
   },
   {
-    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
-    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
-    "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
-    "publishedAt": "2026-11-20T22:00:41.000Z",
-    "addedAt": "2026-11-22T18:18:59.932Z"
-  },
-  {
     "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-later-hi",
     "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
     "url": "https://www.goodnewsnetwork.org/__trashed-70/",
@@ -378,6 +378,16 @@
     "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
     "publishedAt": "2026-11-20T22:00:41.000Z",
     "addedAt": "2026-11-21T17:54:08.603Z"
+  },
+  {
+    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
+    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+    "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
+    "publishedAt": "2026-11-20T22:00:41.000Z",
+    "addedAt": "2026-11-22T18:18:59.932Z"
   },
   {
     "id": "community-steps-up-to-replace-teen-business-owner-s-stolen-l",
@@ -1487,16 +1497,6 @@
     "category": "technology",
     "summary": "JoyDrops: Short Films With Big Hearts and Even Bigger Ambitions Good News Network and Switchboard Magazine have joined forces on JoyDrops, a curated slate of awards-season documentary short films that offer positive pers",
     "publishedAt": "2026-10-29T19:06:13.000Z",
-    "addedAt": "2026-10-30T16:57:34.875Z"
-  },
-  {
-    "id": "disabled-veteran-receives-donated-car-beautifully-refurbishe",
-    "title": "Disabled Veteran Receives Donated Car Beautifully Refurbished by Auto Collision Students",
-    "url": "https://www.goodnewsnetwork.org/disabled-veteran-receives-donated-car-beautifully-refurbished-by-auto-collision-students/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "Auto collision students refurbished and donated a car to a disabled veteran in Minneapolis.",
-    "publishedAt": "2026-10-29T18:30:19.000Z",
     "addedAt": "2026-10-30T16:57:34.875Z"
   }
 ]
