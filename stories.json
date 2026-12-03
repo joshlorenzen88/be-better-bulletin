@@ -1,5 +1,135 @@
 [
   {
+    "id": "world-s-largest-electric-ferries-will-do-40-knots-and-charge",
+    "title": "World’s Largest Electric Ferries Will Do 40 Knots and Charge in 30 Minutes When They Debut in 2028",
+    "url": "https://www.goodnewsnetwork.org/worlds-largest-electric-ferries-will-do-40-knots-and-charge-in-30-minutes-when-they-debut-in-2028/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "Denmark is building the world's largest electric ferries, capable of 40 knots and charging in 30 minutes, debuting in 2028 as part of maritime decarbonization efforts.",
+    "publishedAt": "2026-12-03T12:30:04.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "how-seahorses-came-home-to-the-gulf-of-naples",
+    "title": "How Seahorses Came Home to the Gulf of Naples",
+    "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+    "source": "Reasons to be Cheerful",
+    "category": "animals",
+    "summary": "Seahorses have returned to the Gulf of Naples in Italy, discovered during a routine monitoring dive in a marine protected area.",
+    "publishedAt": "2026-12-03T08:00:37.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "a-23-million-boost-to-protect-pacific-island-ecosystems-thre",
+    "title": "A $23 Million Boost to Protect Pacific Island Ecosystems Threatened by Invasive Species",
+    "url": "https://www.goodnewsnetwork.org/nonprofit-aims-to-restore-native-ecosystem-on-80-pacific-islands-thanks-to-government-giving/",
+    "source": "Good News Network",
+    "category": "environment",
+    "summary": "A $23 million funding boost will help protect Pacific island ecosystems threatened by invasive species across the region's 30,000 islands.",
+    "publishedAt": "2026-12-02T18:30:22.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "hundreds-show-up-to-honor-army-veteran-who-died-without-rela",
+    "title": "Hundreds Show Up to Honor Army Veteran Who Died Without Relatives (WATCH)",
+    "url": "https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "Hundreds of strangers and fellow veterans attended the funeral of a 94-year-old Army veteran who had no living relatives, ensuring he was not laid to rest alone.",
+    "publishedAt": "2026-12-02T16:30:17.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "what-we-re-reading-an-access-centered-rave",
+    "title": "What We’re Reading: An Access-Centered Rave",
+    "url": "https://reasonstobecheerful.world/what-were-reading-access-centered-rave/",
+    "source": "Reasons to be Cheerful",
+    "category": "technology",
+    "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking.",
+    "publishedAt": "2026-12-02T15:18:14.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "the-boys-and-the-bees-finds-joy-wonder-and-a-little-bravery",
+    "title": "The Boys and the Bees Finds Joy, Wonder and a Little Bravery on a Georgia Farm",
+    "url": "https://www.goodnewsnetwork.org/the-boys-and-the-bees-finds-joy-wonder-and-a-little-bravery-on-a-georgia-farm/",
+    "source": "Good News Network",
+    "category": "animals",
+    "summary": "JoyDrops champions awards-eligible documentary shorts about joy, a counterweight to a category often dominated by tragedy.",
+    "publishedAt": "2026-12-02T15:10:07.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "charities-set-to-receive-billions-as-warren-buffett-the-peop",
+    "title": "Charities Set to Receive Billions as Warren Buffett (‘the People’s Billionaire’) Makes Good on Promise",
+    "url": "https://www.goodnewsnetwork.org/warren-buffett-philanthropy/",
+    "source": "Good News Network",
+    "category": "animals",
+    "summary": "While the world remembers Warren Buffett as one of history’s most successful stock pickers, and the man who transformed a struggling textile company into a trillion-dollar business conglomerate—his final decades were def",
+    "publishedAt": "2026-12-02T14:01:30.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "lake-chad-more-than-doubles-in-size-over-25-years-upending-r",
+    "title": "Lake Chad More Than Doubles in Size Over 25 Years, Upending Reputation as Symbol of the Climate Crisis",
+    "url": "https://www.goodnewsnetwork.org/lake-chad-more-than-doubles-in-size-over-25-years-upending-reputation-as-symbol-of-the-climate-crisis/",
+    "source": "Good News Network",
+    "category": "environment",
+    "summary": "Lake Chad has more than doubled in size over 25 years, reversing its reputation as a climate crisis symbol and opening irrigation potential for 30 million people.",
+    "publishedAt": "2026-12-02T14:00:22.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "50-000-newly-planted-cypress-trees-will-help-bring-a-flood-r",
+    "title": "50,000 Newly Planted Cypress Trees Will Help Bring a Flood-Ravaged Texas River Back to Life",
+    "url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/",
+    "source": "Good News Network",
+    "category": "environment",
+    "summary": "A Texas reforestation effort is planting 50,000 cypress trees and collecting 850,000 seeds to restore a river devastated by catastrophic flooding.",
+    "publishedAt": "2026-12-02T12:30:49.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "come-leave-a-message-after-the-beep-for-someone-who-needs-su",
+    "title": "Come Leave a Message After the Beep for Someone Who Needs Support–Or Listen if You Need One",
+    "url": "https://www.goodnewsnetwork.org/come-leave-a-message-after-the-beep-for-someone-who-needs-support-or-listen-if-you-need-one/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "If you had 30 seconds to offer someone words of comfort, inspiration, or advice, what would you say?",
+    "publishedAt": "2026-12-01T19:30:10.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "giving-tuesday-employees-turn-volunteer-hours-into-grants-fr",
+    "title": "Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities",
+    "url": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "Target is directing $1 million in combined grants to nonprofits chosen by 100 employees being recognized for their volunteer service on Giving Tuesday.",
+    "publishedAt": "2026-12-01T16:31:07.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "he-found-his-late-grandfather-s-truck-for-sale-the-owner-gav",
+    "title": "He Found His Late Grandfather’s Truck for Sale. The Owner Gave it to Him as a Surprise",
+    "url": "https://www.goodnewsnetwork.org/he-found-his-late-grandfathers-truck-for-sale-the-owner-gave-it-to-him-as-a-surprise/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "A Michigan man was reunited with his late grandfather's truck after a seller refused his offer and gave the vehicle to him for free as a surprise.",
+    "publishedAt": "2026-12-01T14:00:16.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "one-in-a-million-yellow-fish-with-mutated-pigmentation-caugh",
+    "title": "‘One in a Million’ Yellow Fish with Mutated Pigmentation Caught by Scientists",
+    "url": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
+    "source": "Good News Network",
+    "category": "animals",
+    "summary": "Scientists on Lake Ontario caught a native fish with rare yellow pigmentation, described by US Fish and Wildlife Service as 'one-in-a-million.'",
+    "publishedAt": "2026-12-01T12:30:43.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
     "id": "heat-insurance-pays-workers-to-stay-home-when-temperatures-s",
     "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
     "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
@@ -10,6 +140,26 @@
     "addedAt": "2026-12-02T08:33:51.953Z"
   },
   {
+    "id": "service-dog-receives-dogtorate-for-helping-owner-through-uni",
+    "title": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
+    "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+    "source": "Good News Network",
+    "category": "animals",
+    "summary": "A service dog received a 'dogtorate' for helping its owner complete university.",
+    "publishedAt": "2026-11-30T19:16:36.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "london-cabbies-volunteer-to-take-sick-children-on-tour-of-th",
+    "title": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
+    "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "London taxi drivers volunteered to drive 28 children to see the city's Christmas lights during the festive season.",
+    "publishedAt": "2026-11-30T16:30:27.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
     "id": "uber-drivers-are-flocking-to-evs",
     "title": "Uber Drivers Are Flocking to EVs",
     "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
@@ -18,6 +168,56 @@
     "summary": "More Uber drivers are switching to electric vehicles, potentially reducing emissions from ride-sharing services.",
     "publishedAt": "2026-11-30T14:58:47.000Z",
     "addedAt": "2026-11-30T23:56:52.075Z"
+  },
+  {
+    "id": "rubik-s-cube-molecule-promises-shapeshifting-semiconductors",
+    "title": "‘Rubik’s Cube Molecule’ Promises Shapeshifting Semiconductors for Biotechnology",
+    "url": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
+    "source": "Good News Network",
+    "category": "science",
+    "summary": "Canadian scientists discovered a molecule that conducts electricity while remaining flexible like natural tissue, with potential applications in biotechnology.",
+    "publishedAt": "2026-11-30T14:00:20.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "hotel-redevelopment-will-spare-iconic-power-plant-on-niagara",
+    "title": "Hotel Redevelopment Will Spare Iconic Power Plant on Niagara Falls from Decay",
+    "url": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
+    "source": "Good News Network",
+    "category": "environment",
+    "summary": "A historic power station at Niagara Falls will be preserved and converted into a luxury hotel instead of left to decay.",
+    "publishedAt": "2026-11-30T12:30:59.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "tiny-vibrations-harnessed-inside-airplane-wings-could-dramat",
+    "title": "Tiny Vibrations Harnessed Inside Airplane Wings Could ‘Dramatically’ Cut Fuel Consumption",
+    "url": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "Researchers are developing technology to harness vibrations in airplane wings to significantly reduce fuel consumption during flight.",
+    "publishedAt": "2026-11-29T23:08:14.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "iconic-tree-honored-in-gingerbread-version-of-hadrian-s-wall",
+    "title": "Iconic Tree Honored in Gingerbread Version of Hadrian’s Wall Where Sycamore was Felled by Vandals",
+    "url": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "An artsy 71-year-old spent weeks designing, baking, and constructing Hadrian’s Wall out of gingerbread—the exact sweet spot where generations have photographed an iconic sycamore tree.",
+    "publishedAt": "2026-11-29T21:02:45.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
+  },
+  {
+    "id": "shedeur-sanders-pays-for-everyone-s-groceries-waiting-in-lin",
+    "title": "Shedeur Sanders Pays for Everyone’s Groceries Waiting in Line at Cleveland Store for Thanksgiving (WATCH)",
+    "url": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "NFL quarterback Shedeur Sanders paid for all groceries for shoppers in line at a Cleveland store before Thanksgiving.",
+    "publishedAt": "2026-11-29T15:42:22.000Z",
+    "addedAt": "2026-12-03T13:09:52.006Z"
   },
   {
     "id": "worthless-chinese-coins-kept-in-shoebox-sell-for-36k-after-r",
@@ -370,16 +570,6 @@
     "addedAt": "2026-11-21T17:54:08.603Z"
   },
   {
-    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-later-hi",
-    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
-    "url": "https://www.goodnewsnetwork.org/__trashed-70/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
-    "publishedAt": "2026-11-20T22:00:41.000Z",
-    "addedAt": "2026-11-21T17:54:08.603Z"
-  },
-  {
     "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
     "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
     "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
@@ -388,6 +578,16 @@
     "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
     "publishedAt": "2026-11-20T22:00:41.000Z",
     "addedAt": "2026-11-22T18:18:59.932Z"
+  },
+  {
+    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-later-hi",
+    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+    "url": "https://www.goodnewsnetwork.org/__trashed-70/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
+    "publishedAt": "2026-11-20T22:00:41.000Z",
+    "addedAt": "2026-11-21T17:54:08.603Z"
   },
   {
     "id": "community-steps-up-to-replace-teen-business-owner-s-stolen-l",
@@ -598,205 +798,5 @@
     "summary": "Levels of two prohibited forever chemicals have dropped significantly in England's rivers and fish.",
     "publishedAt": "2026-11-16T16:30:13.000Z",
     "addedAt": "2026-11-16T20:50:40.958Z"
-  },
-  {
-    "id": "tokyo-tackles-trash-troubles-with-new-generation-of-robotic",
-    "title": "Tokyo Tackles Trash Troubles with New Generation of Robotic Street Waste Bins",
-    "url": "https://www.goodnewsnetwork.org/tokyo-tackles-trash-troubles-with-new-generation-of-robotic-street-waste-bins/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "Tokyo is deploying robotic waste bins to address trash management challenges and improve the tourism experience.",
-    "publishedAt": "2026-11-16T14:00:03.000Z",
-    "addedAt": "2026-11-16T20:50:40.958Z"
-  },
-  {
-    "id": "climbers-lug-endangered-and-orphaned-seal-pup-up-a-cliff-to",
-    "title": "Climbers Lug Endangered and Orphaned Seal Pup Up a Cliff to Safety",
-    "url": "https://www.goodnewsnetwork.org/climbers-lug-endangered-and-orphaned-seal-pup-up-a-cliff-to-safety/",
-    "source": "Good News Network",
-    "category": "animals",
-    "summary": "Rock climbers rescued an orphaned seal pup by carrying it up a cliff to safety in Greece.",
-    "publishedAt": "2026-11-16T12:30:00.000Z",
-    "addedAt": "2026-11-16T20:50:40.958Z"
-  },
-  {
-    "id": "can-barbershops-turn-trust-into-better-health-for-black-men",
-    "title": "Can Barbershops Turn Trust Into Better Health for Black Men?",
-    "url": "https://reasonstobecheerful.world/barbershops-black-men-hypertension-screenings/",
-    "source": "Reasons to be Cheerful",
-    "category": "science",
-    "summary": "It is a Tuesday morning at Against Da Grain, a barbershop on a quiet street on Staten Island’s North Shore.",
-    "publishedAt": "2026-11-16T08:00:15.000Z",
-    "addedAt": "2026-11-16T20:50:40.958Z"
-  },
-  {
-    "id": "they-became-pen-pals-as-teens-now-32-years-later-they-re-hap",
-    "title": "They Became Pen Pals as Teens, Now 32 Years Later They’re Happily Married",
-    "url": "https://www.goodnewsnetwork.org/they-became-pen-pals-as-teens-now-32-years-later-theyre-happily-married/",
-    "source": "Good News Network",
-    "category": "animals",
-    "summary": "In 1994, David vacationed on the Greek island of Kos with his family for a memorable week in which the English teen met a new pen pal.",
-    "publishedAt": "2026-11-15T22:29:05.000Z",
-    "addedAt": "2026-11-16T20:50:40.958Z"
-  },
-  {
-    "id": "world-first-bone-marrow-transplant-successfully-treats-non-m",
-    "title": "World-First Bone Marrow Transplant Successfully Treats Non-Malignant Disease",
-    "url": "https://www.goodnewsnetwork.org/world-first-bone-marrow-transplant-successfully-treats-non-malignant-disease/",
-    "source": "Good News Network",
-    "category": "science",
-    "summary": "A bone marrow transplant successfully treated a non-malignant disease for the first time.",
-    "publishedAt": "2026-11-15T20:32:08.000Z",
-    "addedAt": "2026-11-16T20:50:40.958Z"
-  },
-  {
-    "id": "san-francisco-gets-its-largest-ever-gift-100m-for-public-par",
-    "title": "San Francisco Gets its Largest-Ever Gift: $100M for Public Parks From Airbnb Founder",
-    "url": "https://www.goodnewsnetwork.org/san-francisco-gets-100m-gift-for-public-parks-from-airbnb-ceo/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "Airbnb CEO Brian Chesky donated $100 million to San Francisco's parks, the largest single gift in the city's history.",
-    "publishedAt": "2026-11-15T15:36:21.000Z",
-    "addedAt": "2026-11-15T17:36:26.817Z"
-  },
-  {
-    "id": "couple-with-autism-and-adhd-find-passion-cleaning-filthy-str",
-    "title": "Couple with Autism and ADHD Find Passion Cleaning Filthy Street Signs",
-    "url": "https://www.goodnewsnetwork.org/couple-with-autism-and-adhd-find-passion-cleaning-filthy-street-signs/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A couple with autism and ADHD is cleaning street signs across the country as a personal mission to improve their communities.",
-    "publishedAt": "2026-11-14T18:56:02.000Z",
-    "addedAt": "2026-11-15T17:36:26.817Z"
-  },
-  {
-    "id": "two-of-the-last-wild-ecosystems-untouched-by-humans-are-decl",
-    "title": "Two of the ‘Last Wild Ecosystems’ Untouched by Humans Are Declared New Sanctuaries",
-    "url": "https://www.goodnewsnetwork.org/two-of-last-wild-ecosystems-untouched-by-humans-declared-new-sanctuaries/",
-    "source": "Good News Network",
-    "category": "environment",
-    "summary": "Remote Pacific Ocean atolls with pristine, undamaged ecosystems have been designated as new sanctuaries.",
-    "publishedAt": "2026-11-14T16:16:07.000Z",
-    "addedAt": "2026-11-14T16:52:54.022Z"
-  },
-  {
-    "id": "heroic-bravery-of-woman-who-hid-troops-from-nazis-in-wwii-re",
-    "title": "Heroic Bravery of Woman who Hid Troops from Nazis in WWII Revealed in Diaries 40 Years After her Death",
-    "url": "https://www.goodnewsnetwork.org/heroic-bravery-of-woman-who-hid-troops-from-nazis-in-wwii/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "The heroic wartime bravery of a British shopkeeper who hid Allied commandos from the Nazis during WWII has been revealed 40 years after her death.",
-    "publishedAt": "2026-11-14T13:26:31.000Z",
-    "addedAt": "2026-11-14T16:52:54.022Z"
-  },
-  {
-    "id": "dr-king-s-lost-draft-of-i-have-a-dream-emerges-from-a-desk-d",
-    "title": "Dr. King’s Lost Draft of ‘I Have a Dream’ Emerges from a Desk Drawer",
-    "url": "https://www.goodnewsnetwork.org/dr-kings-lost-draft-of-i-have-a-dream-emerges-from-a-desk-drawer/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "A penned draft of the famous ‘I have a Dream’ speech, written by Martin Luther King Jr.",
-    "publishedAt": "2026-11-13T19:30:02.000Z",
-    "addedAt": "2026-11-14T16:52:54.022Z"
-  },
-  {
-    "id": "man-rescues-trapped-neighbors-from-biblical-florida-flooding",
-    "title": "Man Rescues Trapped Neighbors from ‘Biblical’ Florida Flooding",
-    "url": "https://www.goodnewsnetwork.org/update-stories-of-daring-rescues-continue-to-surface-from-flooded-florida-communities/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A Florida man risked his life to rescue two vulnerable neighbors during severe flooding, one recovering from surgery and another living with ALS.",
-    "publishedAt": "2026-11-13T16:30:59.000Z",
-    "addedAt": "2026-11-13T18:26:13.626Z"
-  },
-  {
-    "id": "infant-goes-from-110-seizures-a-day-to-seizure-free-with-exp",
-    "title": "Infant Goes from 110 Seizures a Day to Seizure-Free with Experimental Treatment",
-    "url": "https://www.goodnewsnetwork.org/infant-goes-from-110-seizures-a-day-to-seizure-free-after-rare-treatment/",
-    "source": "Good News Network",
-    "category": "science",
-    "summary": "An infant who suffered roughly 110 seizures daily became seizure-free after receiving an experimental treatment.",
-    "publishedAt": "2026-11-13T14:00:22.000Z",
-    "addedAt": "2026-11-13T18:26:13.626Z"
-  },
-  {
-    "id": "wwii-tryst-at-the-center-of-80-year-mystery-that-s-now-unite",
-    "title": "WWII Tryst at the Center of 80+Year Mystery That’s Now United Two Families",
-    "url": "https://www.goodnewsnetwork.org/canadian-family-finally-identifies-grandfathers-long-lost-wwii-baby-in-england-after-80-years/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "An 81-year-old Englishman grew up wondering who his real father was.",
-    "publishedAt": "2026-11-13T12:30:36.000Z",
-    "addedAt": "2026-11-13T18:26:13.626Z"
-  },
-  {
-    "id": "maui-is-becoming-a-living-laboratory-for-regenerative-touris",
-    "title": "Maui Is Becoming a Living Laboratory for Regenerative Tourism",
-    "url": "https://reasonstobecheerful.world/maui-living-laboratory-regenerative-tourism/",
-    "source": "Reasons to be Cheerful",
-    "category": "community",
-    "summary": "Maui is developing regenerative tourism practices following the August 2023 wildfires that affected West Maui.",
-    "publishedAt": "2026-11-13T08:00:12.000Z",
-    "addedAt": "2026-11-13T18:26:13.626Z"
-  },
-  {
-    "id": "china-switches-on-world-s-biggest-example-of-new-cheap-green",
-    "title": "China Switches on World’s Biggest Example of New, Cheap Green Energy Storage",
-    "url": "https://www.goodnewsnetwork.org/worlds-largest-liquid-air-renewable-energy-storage-system-switches-on/",
-    "source": "Good News Network",
-    "category": "environment",
-    "summary": "China activated the world's largest demonstration plant for a new type of renewable energy storage technology.",
-    "publishedAt": "2026-11-12T19:30:02.000Z",
-    "addedAt": "2026-11-13T18:26:13.626Z"
-  },
-  {
-    "id": "documentarian-helps-103-yo-d-day-survivor-recover-his-lost-w",
-    "title": "Documentarian Helps 103-yo D-Day Survivor Recover His Lost War Medals–Just in Time for Veterans Day",
-    "url": "https://www.goodnewsnetwork.org/documentarian-helps-103-yo-d-day-survivor-recover-his-lost-war-medals-just-in-time-for-veterans-day/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A 103-year-old D-Day veteran was reunited with his lost war medals just in time for Veterans Day.",
-    "publishedAt": "2026-11-12T16:30:00.000Z",
-    "addedAt": "2026-11-12T18:43:58.569Z"
-  },
-  {
-    "id": "100-year-old-store-mom-surprised-with-her-first-birthday-par",
-    "title": "100-Year-Old ‘Store Mom’ Surprised With Her First Birthday Party",
-    "url": "https://www.goodnewsnetwork.org/100-year-old-store-mom-first-birthday-party/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A 100-year-old woman who visits her local Lowe's regularly was surprised with her first-ever birthday party by the store's employees.",
-    "publishedAt": "2026-11-12T14:07:08.000Z",
-    "addedAt": "2026-11-12T18:43:58.569Z"
-  },
-  {
-    "id": "there-s-a-georgia-o-keeffe-in-the-closet-words-that-led-to-p",
-    "title": "‘There’s a Georgia O’Keeffe in the Closet’ – Words that Led to Painting’s Joyous Rediscovery",
-    "url": "https://www.goodnewsnetwork.org/theres-a-georgia-okeefe-in-the-closet-words-that-led-to-paintings-joyous-rediscovery/",
-    "source": "Good News Network",
-    "category": "culture",
-    "summary": "A lost Georgia O'Keeffe painting was discovered in a closet during an apartment cleanout in New York's East Village.",
-    "publishedAt": "2026-11-12T14:00:23.000Z",
-    "addedAt": "2026-11-12T18:43:58.569Z"
-  },
-  {
-    "id": "brave-teens-execute-paddleboard-rescue-of-flooded-neighbors",
-    "title": "Brave Teens Execute Paddleboard Rescue of Flooded Neighbors – ‘Faith in Humanity Restored’",
-    "url": "https://www.goodnewsnetwork.org/brave-teens-execute-paddleboard-rescue-of-flooded-neighbors-faith-in-humanity-restored/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "Teenage neighbors rescued a woman and her son from flooding in Florida using paddleboards.",
-    "publishedAt": "2026-11-12T12:30:42.000Z",
-    "addedAt": "2026-11-12T18:43:58.569Z"
-  },
-  {
-    "id": "imagining-the-mossy-cities-of-the-future",
-    "title": "Imagining the Mossy Cities of the Future",
-    "url": "https://reasonstobecheerful.world/moss-as-living-infrastructure/",
-    "source": "Reasons to be Cheerful",
-    "category": "technology",
-    "summary": "This story has been co-published by Reasons to be Cheerful and the Outrider Foundation.",
-    "publishedAt": "2026-11-12T08:00:43.000Z",
-    "addedAt": "2026-11-12T18:43:58.569Z"
   }
 ]
