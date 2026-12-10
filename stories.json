@@ -1,5 +1,15 @@
 [
   {
+    "id": "what-we-re-reading-can-we-end-factory-farming",
+    "title": "What We’re Reading: Can We End Factory Farming?",
+    "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
+    "source": "Reasons to be Cheerful",
+    "category": "technology",
+    "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking.",
+    "publishedAt": "2026-12-09T14:50:35.000Z",
+    "addedAt": "2026-12-10T01:20:30.660Z"
+  },
+  {
     "id": "uzbekistan-is-writing-a-new-chapter-for-young-readers",
     "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
     "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
@@ -730,16 +740,6 @@
     "addedAt": "2026-11-21T17:54:08.603Z"
   },
   {
-    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-later-hi",
-    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
-    "url": "https://www.goodnewsnetwork.org/__trashed-70/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
-    "publishedAt": "2026-11-20T22:00:41.000Z",
-    "addedAt": "2026-11-21T17:54:08.603Z"
-  },
-  {
     "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
     "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
     "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
@@ -748,6 +748,16 @@
     "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
     "publishedAt": "2026-11-20T22:00:41.000Z",
     "addedAt": "2026-11-22T18:18:59.932Z"
+  },
+  {
+    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-later-hi",
+    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+    "url": "https://www.goodnewsnetwork.org/__trashed-70/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
+    "publishedAt": "2026-11-20T22:00:41.000Z",
+    "addedAt": "2026-11-21T17:54:08.603Z"
   },
   {
     "id": "community-steps-up-to-replace-teen-business-owner-s-stolen-l",
@@ -788,15 +798,5 @@
     "summary": "Montreal is using ocean sounds in a public park to help reduce the effects of traffic noise pollution.",
     "publishedAt": "2026-11-20T08:00:05.000Z",
     "addedAt": "2026-11-20T18:59:27.031Z"
-  },
-  {
-    "id": "she-checked-on-her-loud-upstairs-neighbor-inspiring-stranger",
-    "title": "She Checked on Her ‘Loud’ Upstairs Neighbor, Inspiring Strangers to Raise More Than $100,000",
-    "url": "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "Neighbors and strangers raised over $109,000 for an 87-year-old woman with Parkinson's Disease after a concerned neighbor checked on her.",
-    "publishedAt": "2026-11-19T16:26:23.000Z",
-    "addedAt": "2026-11-19T19:23:51.929Z"
   }
 ]
