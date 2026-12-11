@@ -1,5 +1,15 @@
 [
   {
+    "id": "montana-s-speedy-new-path-to-in-demand-jobs",
+    "title": "Montana’s Speedy New Path to In-Demand Jobs",
+    "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
+    "source": "Reasons to be Cheerful",
+    "category": "animals",
+    "summary": "This story was produced by The Hechinger Report, a nonprofit, nonpartisan news outlet focused on education.",
+    "publishedAt": "2026-12-10T15:53:44.000Z",
+    "addedAt": "2026-12-11T04:13:44.335Z"
+  },
+  {
     "id": "what-we-re-reading-can-we-end-factory-farming",
     "title": "What We’re Reading: Can We End Factory Farming?",
     "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
@@ -740,16 +750,6 @@
     "addedAt": "2026-11-21T17:54:08.603Z"
   },
   {
-    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
-    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
-    "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
-    "publishedAt": "2026-11-20T22:00:41.000Z",
-    "addedAt": "2026-11-22T18:18:59.932Z"
-  },
-  {
     "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-later-hi",
     "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
     "url": "https://www.goodnewsnetwork.org/__trashed-70/",
@@ -758,6 +758,16 @@
     "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
     "publishedAt": "2026-11-20T22:00:41.000Z",
     "addedAt": "2026-11-21T17:54:08.603Z"
+  },
+  {
+    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
+    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+    "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
+    "publishedAt": "2026-11-20T22:00:41.000Z",
+    "addedAt": "2026-11-22T18:18:59.932Z"
   },
   {
     "id": "community-steps-up-to-replace-teen-business-owner-s-stolen-l",
@@ -787,16 +797,6 @@
     "category": "community",
     "summary": "A Toronto-area chef cooks meals for 100 people in need every Tuesday using food bank ingredients.",
     "publishedAt": "2026-11-20T12:30:29.000Z",
-    "addedAt": "2026-11-20T18:59:27.031Z"
-  },
-  {
-    "id": "montreal-is-harnessing-soothing-ocean-sounds-to-combat-traff",
-    "title": "Montreal Is Harnessing Soothing Ocean Sounds to Combat Traffic Noise",
-    "url": "https://reasonstobecheerful.world/montreal-harnessing-ocean-sounds-countering-traffic-noise/",
-    "source": "Reasons to be Cheerful",
-    "category": "environment",
-    "summary": "Montreal is using ocean sounds in a public park to help reduce the effects of traffic noise pollution.",
-    "publishedAt": "2026-11-20T08:00:05.000Z",
     "addedAt": "2026-11-20T18:59:27.031Z"
   }
 ]
