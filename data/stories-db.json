@@ -1,5 +1,25 @@
 [
   {
+    "id": "today-s-cooking-oil-could-become-tomorrow-s-soap",
+    "title": "Today’s Cooking Oil Could Become Tomorrow’s Soap",
+    "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
+    "source": "Reasons to be Cheerful",
+    "category": "science",
+    "summary": "A researcher is developing a process to convert cooking oil into soap, inspired by an oil train derailment disaster.",
+    "publishedAt": "2026-12-15T08:00:47.000Z",
+    "addedAt": "2026-12-15T08:22:18.011Z"
+  },
+  {
+    "id": "why-teachers-are-bringing-food-into-classrooms",
+    "title": "Why Teachers Are Bringing Food Into Classrooms",
+    "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+    "source": "Reasons to be Cheerful",
+    "category": "technology",
+    "summary": "Last year, when Samuel Hill was a junior in high school, he tried Quorn, a meat substitute made from fungus, for the first time.",
+    "publishedAt": "2026-12-14T08:00:38.000Z",
+    "addedAt": "2026-12-15T08:22:18.011Z"
+  },
+  {
     "id": "she-planted-a-front-yard-garden-and-ended-up-growing-a-commu",
     "title": "She Planted a Front-Yard Garden and Ended Up Growing a Community",
     "url": "https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/",
@@ -1070,16 +1090,6 @@
     "addedAt": "2026-11-21T17:54:08.603Z"
   },
   {
-    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
-    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
-    "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
-    "publishedAt": "2026-11-20T22:00:41.000Z",
-    "addedAt": "2026-11-22T18:18:59.932Z"
-  },
-  {
     "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-later-hi",
     "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
     "url": "https://www.goodnewsnetwork.org/__trashed-70/",
@@ -1088,6 +1098,16 @@
     "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
     "publishedAt": "2026-11-20T22:00:41.000Z",
     "addedAt": "2026-11-21T17:54:08.603Z"
+  },
+  {
+    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
+    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+    "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
+    "publishedAt": "2026-11-20T22:00:41.000Z",
+    "addedAt": "2026-11-22T18:18:59.932Z"
   },
   {
     "id": "community-steps-up-to-replace-teen-business-owner-s-stolen-l",
@@ -1477,26 +1497,6 @@
     "category": "culture",
     "summary": "A lost Georgia O'Keeffe painting was discovered in a closet during an apartment cleanout in New York's East Village.",
     "publishedAt": "2026-11-12T14:00:23.000Z",
-    "addedAt": "2026-11-12T18:43:58.569Z"
-  },
-  {
-    "id": "brave-teens-execute-paddleboard-rescue-of-flooded-neighbors",
-    "title": "Brave Teens Execute Paddleboard Rescue of Flooded Neighbors – ‘Faith in Humanity Restored’",
-    "url": "https://www.goodnewsnetwork.org/brave-teens-execute-paddleboard-rescue-of-flooded-neighbors-faith-in-humanity-restored/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "Teenage neighbors rescued a woman and her son from flooding in Florida using paddleboards.",
-    "publishedAt": "2026-11-12T12:30:42.000Z",
-    "addedAt": "2026-11-12T18:43:58.569Z"
-  },
-  {
-    "id": "imagining-the-mossy-cities-of-the-future",
-    "title": "Imagining the Mossy Cities of the Future",
-    "url": "https://reasonstobecheerful.world/moss-as-living-infrastructure/",
-    "source": "Reasons to be Cheerful",
-    "category": "technology",
-    "summary": "This story has been co-published by Reasons to be Cheerful and the Outrider Foundation.",
-    "publishedAt": "2026-11-12T08:00:43.000Z",
     "addedAt": "2026-11-12T18:43:58.569Z"
   }
 ]
