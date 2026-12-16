@@ -1,5 +1,95 @@
 [
   {
+    "id": "first-responders-execute-daring-road-tunnel-rescue-moments-b",
+    "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+    "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "First responders rescued trapped drivers from a 15-car pile-up inside a Nevada tunnel.",
+    "publishedAt": "2026-12-16T16:44:29.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "food-banks-nationwide-see-millions-of-dollars-after-mackenzi",
+    "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
+    "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "Food banks nationwide received distributions from Mackenzie Scott's $1 billion donation to Feeding America.",
+    "publishedAt": "2026-12-16T16:05:41.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "what-we-re-reading-fog-to-the-rescue",
+    "title": "What We’re Reading: Fog to the Rescue",
+    "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
+    "source": "Reasons to be Cheerful",
+    "category": "environment",
+    "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking.",
+    "publishedAt": "2026-12-16T14:47:20.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "food-allergy-rates-have-fallen-by-one-third-10-years-after-n",
+    "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
+    "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+    "source": "Good News Network",
+    "category": "science",
+    "summary": "Childhood food allergy rates fell by one-third in Australia after new infant feeding guidelines were implemented.",
+    "publishedAt": "2026-12-16T14:00:25.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "australian-outback-ranch-to-become-vast-wildlife-sanctuary-a",
+    "title": "Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation",
+    "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+    "source": "Good News Network",
+    "category": "environment",
+    "summary": "An Australian outback ranch will become a wildlife sanctuary following a UK-based family's donation.",
+    "publishedAt": "2026-12-16T12:30:31.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "teen-cancer-survivor-gives-away-make-a-wish-wish-to-help-the",
+    "title": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
+    "url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "A teen cancer survivor gave her Make-A-Wish grant to help people experiencing homelessness.",
+    "publishedAt": "2026-12-15T20:19:17.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of",
+    "title": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
+    "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
+    "source": "Good News Network",
+    "category": "science",
+    "summary": "Researchers are using tobacco plants to produce a critical chemotherapy drug.",
+    "publishedAt": "2026-12-15T19:30:52.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "archeologists-follow-old-looters-tunnels-to-a-pair-of-unopen",
+    "title": "Archeologists Follow Old Looters’ Tunnels to a Pair of Unopened Mayan Tombs and a Big Discovery",
+    "url": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
+    "source": "Good News Network",
+    "category": "science",
+    "summary": "Archaeologists in Guatemala are getting their first look at a pair of newly discovered and untouched Mayan tombs that could change how they see that ancient civilization’s relationship with the powerful city-state Teoti…",
+    "publishedAt": "2026-12-15T14:30:33.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buri",
+    "title": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
+    "url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
+    "source": "Good News Network",
+    "category": "animals",
+    "summary": "A mother dingo flagged down a motorist to help rescue her pup that was buried alive.",
+    "publishedAt": "2026-12-15T12:38:42.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
     "id": "today-s-cooking-oil-could-become-tomorrow-s-soap",
     "title": "Today’s Cooking Oil Could Become Tomorrow’s Soap",
     "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
@@ -8,6 +98,66 @@
     "summary": "A researcher is developing a process to convert cooking oil into soap, inspired by an oil train derailment disaster.",
     "publishedAt": "2026-12-15T08:00:47.000Z",
     "addedAt": "2026-12-15T08:22:18.011Z"
+  },
+  {
+    "id": "tennessee-mom-gets-new-car-and-a-year-of-rent-after-passing",
+    "title": "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)",
+    "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "What happens when a viral content creator hits the streets in search of a simple act of kindness?",
+    "publishedAt": "2026-12-14T22:58:44.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "squirrel-s-sneak-attack-on-an-owl-wins-2026-comedy-wildlife",
+    "title": "Squirrel’s Sneak Attack on an Owl Wins 2026 Comedy Wildlife Photo Awards (LOOK)",
+    "url": "https://www.goodnewsnetwork.org/244772-2/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "A 7-month-old great horned owl fledgling was knocked from its perch by a squirrel—and a photographer won the Comedy Wildlife Photography Awards for capturing an unbelievable still of the moment.",
+    "publishedAt": "2026-12-14T21:02:41.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "historic-hawaiian-land-once-designated-for-a-luxury-resort-i",
+    "title": "Historic Hawaiian Land Once Designated for a Luxury Resort Is Now a Permanent Preserve",
+    "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
+    "source": "Good News Network",
+    "category": "environment",
+    "summary": "A Hawaiian ridge above Hanalei Bay, formerly planned for a resort, is now a permanent preserve.",
+    "publishedAt": "2026-12-14T17:02:06.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "off-duty-plow-driver-leads-ambulance-carrying-newborn-50-mil",
+    "title": "Off-Duty Plow Driver Leads Ambulance Carrying Newborn 50 Miles Through Idaho Snowstorm (WATCH)",
+    "url": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "An off-duty snowplow driver led an ambulance carrying a newborn through an Idaho snowstorm.",
+    "publishedAt": "2026-12-14T16:30:04.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "one-of-gta6-s-biggest-fans-is-82-and-she-lives-in-a-french-r",
+    "title": "One of GTA6’s Biggest Fans is 82 and She Lives in a French Retirement Home",
+    "url": "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "8 months ago, retirement home resident Jacqueline Bogais lost her husband.",
+    "publishedAt": "2026-12-14T14:26:34.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "koalas-flourish-in-brisbane-park-again-after-given-a-safe-ha",
+    "title": "Koalas Flourish in Brisbane Park Again, After Given ‘A Safe Habitat with a Few Boys Around’",
+    "url": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/",
+    "source": "Good News Network",
+    "category": "animals",
+    "summary": "A University of Queensland program has successfully expanded koala populations in a Brisbane nature reserve by providing safe habitat.",
+    "publishedAt": "2026-12-14T13:40:55.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
   },
   {
     "id": "why-teachers-are-bringing-food-into-classrooms",
@@ -1090,16 +1240,6 @@
     "addedAt": "2026-11-21T17:54:08.603Z"
   },
   {
-    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
-    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
-    "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
-    "publishedAt": "2026-11-20T22:00:41.000Z",
-    "addedAt": "2026-11-22T18:18:59.932Z"
-  },
-  {
     "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-later-hi",
     "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
     "url": "https://www.goodnewsnetwork.org/__trashed-70/",
@@ -1108,6 +1248,16 @@
     "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
     "publishedAt": "2026-11-20T22:00:41.000Z",
     "addedAt": "2026-11-21T17:54:08.603Z"
+  },
+  {
+    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
+    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+    "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
+    "publishedAt": "2026-11-20T22:00:41.000Z",
+    "addedAt": "2026-11-22T18:18:59.932Z"
   },
   {
     "id": "community-steps-up-to-replace-teen-business-owner-s-stolen-l",
@@ -1348,155 +1498,5 @@
     "summary": "It is a Tuesday morning at Against Da Grain, a barbershop on a quiet street on Staten Island’s North Shore.",
     "publishedAt": "2026-11-16T08:00:15.000Z",
     "addedAt": "2026-11-16T20:50:40.958Z"
-  },
-  {
-    "id": "they-became-pen-pals-as-teens-now-32-years-later-they-re-hap",
-    "title": "They Became Pen Pals as Teens, Now 32 Years Later They’re Happily Married",
-    "url": "https://www.goodnewsnetwork.org/they-became-pen-pals-as-teens-now-32-years-later-theyre-happily-married/",
-    "source": "Good News Network",
-    "category": "animals",
-    "summary": "In 1994, David vacationed on the Greek island of Kos with his family for a memorable week in which the English teen met a new pen pal.",
-    "publishedAt": "2026-11-15T22:29:05.000Z",
-    "addedAt": "2026-11-16T20:50:40.958Z"
-  },
-  {
-    "id": "world-first-bone-marrow-transplant-successfully-treats-non-m",
-    "title": "World-First Bone Marrow Transplant Successfully Treats Non-Malignant Disease",
-    "url": "https://www.goodnewsnetwork.org/world-first-bone-marrow-transplant-successfully-treats-non-malignant-disease/",
-    "source": "Good News Network",
-    "category": "science",
-    "summary": "A bone marrow transplant successfully treated a non-malignant disease for the first time.",
-    "publishedAt": "2026-11-15T20:32:08.000Z",
-    "addedAt": "2026-11-16T20:50:40.958Z"
-  },
-  {
-    "id": "san-francisco-gets-its-largest-ever-gift-100m-for-public-par",
-    "title": "San Francisco Gets its Largest-Ever Gift: $100M for Public Parks From Airbnb Founder",
-    "url": "https://www.goodnewsnetwork.org/san-francisco-gets-100m-gift-for-public-parks-from-airbnb-ceo/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "Airbnb CEO Brian Chesky donated $100 million to San Francisco's parks, the largest single gift in the city's history.",
-    "publishedAt": "2026-11-15T15:36:21.000Z",
-    "addedAt": "2026-11-15T17:36:26.817Z"
-  },
-  {
-    "id": "couple-with-autism-and-adhd-find-passion-cleaning-filthy-str",
-    "title": "Couple with Autism and ADHD Find Passion Cleaning Filthy Street Signs",
-    "url": "https://www.goodnewsnetwork.org/couple-with-autism-and-adhd-find-passion-cleaning-filthy-street-signs/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A couple with autism and ADHD is cleaning street signs across the country as a personal mission to improve their communities.",
-    "publishedAt": "2026-11-14T18:56:02.000Z",
-    "addedAt": "2026-11-15T17:36:26.817Z"
-  },
-  {
-    "id": "two-of-the-last-wild-ecosystems-untouched-by-humans-are-decl",
-    "title": "Two of the ‘Last Wild Ecosystems’ Untouched by Humans Are Declared New Sanctuaries",
-    "url": "https://www.goodnewsnetwork.org/two-of-last-wild-ecosystems-untouched-by-humans-declared-new-sanctuaries/",
-    "source": "Good News Network",
-    "category": "environment",
-    "summary": "Remote Pacific Ocean atolls with pristine, undamaged ecosystems have been designated as new sanctuaries.",
-    "publishedAt": "2026-11-14T16:16:07.000Z",
-    "addedAt": "2026-11-14T16:52:54.022Z"
-  },
-  {
-    "id": "heroic-bravery-of-woman-who-hid-troops-from-nazis-in-wwii-re",
-    "title": "Heroic Bravery of Woman who Hid Troops from Nazis in WWII Revealed in Diaries 40 Years After her Death",
-    "url": "https://www.goodnewsnetwork.org/heroic-bravery-of-woman-who-hid-troops-from-nazis-in-wwii/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "The heroic wartime bravery of a British shopkeeper who hid Allied commandos from the Nazis during WWII has been revealed 40 years after her death.",
-    "publishedAt": "2026-11-14T13:26:31.000Z",
-    "addedAt": "2026-11-14T16:52:54.022Z"
-  },
-  {
-    "id": "dr-king-s-lost-draft-of-i-have-a-dream-emerges-from-a-desk-d",
-    "title": "Dr. King’s Lost Draft of ‘I Have a Dream’ Emerges from a Desk Drawer",
-    "url": "https://www.goodnewsnetwork.org/dr-kings-lost-draft-of-i-have-a-dream-emerges-from-a-desk-drawer/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "A penned draft of the famous ‘I have a Dream’ speech, written by Martin Luther King Jr.",
-    "publishedAt": "2026-11-13T19:30:02.000Z",
-    "addedAt": "2026-11-14T16:52:54.022Z"
-  },
-  {
-    "id": "man-rescues-trapped-neighbors-from-biblical-florida-flooding",
-    "title": "Man Rescues Trapped Neighbors from ‘Biblical’ Florida Flooding",
-    "url": "https://www.goodnewsnetwork.org/update-stories-of-daring-rescues-continue-to-surface-from-flooded-florida-communities/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A Florida man risked his life to rescue two vulnerable neighbors during severe flooding, one recovering from surgery and another living with ALS.",
-    "publishedAt": "2026-11-13T16:30:59.000Z",
-    "addedAt": "2026-11-13T18:26:13.626Z"
-  },
-  {
-    "id": "infant-goes-from-110-seizures-a-day-to-seizure-free-with-exp",
-    "title": "Infant Goes from 110 Seizures a Day to Seizure-Free with Experimental Treatment",
-    "url": "https://www.goodnewsnetwork.org/infant-goes-from-110-seizures-a-day-to-seizure-free-after-rare-treatment/",
-    "source": "Good News Network",
-    "category": "science",
-    "summary": "An infant who suffered roughly 110 seizures daily became seizure-free after receiving an experimental treatment.",
-    "publishedAt": "2026-11-13T14:00:22.000Z",
-    "addedAt": "2026-11-13T18:26:13.626Z"
-  },
-  {
-    "id": "wwii-tryst-at-the-center-of-80-year-mystery-that-s-now-unite",
-    "title": "WWII Tryst at the Center of 80+Year Mystery That’s Now United Two Families",
-    "url": "https://www.goodnewsnetwork.org/canadian-family-finally-identifies-grandfathers-long-lost-wwii-baby-in-england-after-80-years/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "An 81-year-old Englishman grew up wondering who his real father was.",
-    "publishedAt": "2026-11-13T12:30:36.000Z",
-    "addedAt": "2026-11-13T18:26:13.626Z"
-  },
-  {
-    "id": "maui-is-becoming-a-living-laboratory-for-regenerative-touris",
-    "title": "Maui Is Becoming a Living Laboratory for Regenerative Tourism",
-    "url": "https://reasonstobecheerful.world/maui-living-laboratory-regenerative-tourism/",
-    "source": "Reasons to be Cheerful",
-    "category": "community",
-    "summary": "Maui is developing regenerative tourism practices following the August 2023 wildfires that affected West Maui.",
-    "publishedAt": "2026-11-13T08:00:12.000Z",
-    "addedAt": "2026-11-13T18:26:13.626Z"
-  },
-  {
-    "id": "china-switches-on-world-s-biggest-example-of-new-cheap-green",
-    "title": "China Switches on World’s Biggest Example of New, Cheap Green Energy Storage",
-    "url": "https://www.goodnewsnetwork.org/worlds-largest-liquid-air-renewable-energy-storage-system-switches-on/",
-    "source": "Good News Network",
-    "category": "environment",
-    "summary": "China activated the world's largest demonstration plant for a new type of renewable energy storage technology.",
-    "publishedAt": "2026-11-12T19:30:02.000Z",
-    "addedAt": "2026-11-13T18:26:13.626Z"
-  },
-  {
-    "id": "documentarian-helps-103-yo-d-day-survivor-recover-his-lost-w",
-    "title": "Documentarian Helps 103-yo D-Day Survivor Recover His Lost War Medals–Just in Time for Veterans Day",
-    "url": "https://www.goodnewsnetwork.org/documentarian-helps-103-yo-d-day-survivor-recover-his-lost-war-medals-just-in-time-for-veterans-day/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A 103-year-old D-Day veteran was reunited with his lost war medals just in time for Veterans Day.",
-    "publishedAt": "2026-11-12T16:30:00.000Z",
-    "addedAt": "2026-11-12T18:43:58.569Z"
-  },
-  {
-    "id": "100-year-old-store-mom-surprised-with-her-first-birthday-par",
-    "title": "100-Year-Old ‘Store Mom’ Surprised With Her First Birthday Party",
-    "url": "https://www.goodnewsnetwork.org/100-year-old-store-mom-first-birthday-party/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A 100-year-old woman who visits her local Lowe's regularly was surprised with her first-ever birthday party by the store's employees.",
-    "publishedAt": "2026-11-12T14:07:08.000Z",
-    "addedAt": "2026-11-12T18:43:58.569Z"
-  },
-  {
-    "id": "there-s-a-georgia-o-keeffe-in-the-closet-words-that-led-to-p",
-    "title": "‘There’s a Georgia O’Keeffe in the Closet’ – Words that Led to Painting’s Joyous Rediscovery",
-    "url": "https://www.goodnewsnetwork.org/theres-a-georgia-okeefe-in-the-closet-words-that-led-to-paintings-joyous-rediscovery/",
-    "source": "Good News Network",
-    "category": "culture",
-    "summary": "A lost Georgia O'Keeffe painting was discovered in a closet during an apartment cleanout in New York's East Village.",
-    "publishedAt": "2026-11-12T14:00:23.000Z",
-    "addedAt": "2026-11-12T18:43:58.569Z"
   }
 ]

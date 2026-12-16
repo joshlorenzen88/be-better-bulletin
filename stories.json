@@ -1,5 +1,95 @@
 [
   {
+    "id": "first-responders-execute-daring-road-tunnel-rescue-moments-b",
+    "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+    "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "First responders rescued trapped drivers from a 15-car pile-up inside a Nevada tunnel.",
+    "publishedAt": "2026-12-16T16:44:29.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "food-banks-nationwide-see-millions-of-dollars-after-mackenzi",
+    "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
+    "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "Food banks nationwide received distributions from Mackenzie Scott's $1 billion donation to Feeding America.",
+    "publishedAt": "2026-12-16T16:05:41.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "what-we-re-reading-fog-to-the-rescue",
+    "title": "What We’re Reading: Fog to the Rescue",
+    "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
+    "source": "Reasons to be Cheerful",
+    "category": "environment",
+    "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking.",
+    "publishedAt": "2026-12-16T14:47:20.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "food-allergy-rates-have-fallen-by-one-third-10-years-after-n",
+    "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
+    "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+    "source": "Good News Network",
+    "category": "science",
+    "summary": "Childhood food allergy rates fell by one-third in Australia after new infant feeding guidelines were implemented.",
+    "publishedAt": "2026-12-16T14:00:25.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "australian-outback-ranch-to-become-vast-wildlife-sanctuary-a",
+    "title": "Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation",
+    "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+    "source": "Good News Network",
+    "category": "environment",
+    "summary": "An Australian outback ranch will become a wildlife sanctuary following a UK-based family's donation.",
+    "publishedAt": "2026-12-16T12:30:31.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "teen-cancer-survivor-gives-away-make-a-wish-wish-to-help-the",
+    "title": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
+    "url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "A teen cancer survivor gave her Make-A-Wish grant to help people experiencing homelessness.",
+    "publishedAt": "2026-12-15T20:19:17.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of",
+    "title": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
+    "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
+    "source": "Good News Network",
+    "category": "science",
+    "summary": "Researchers are using tobacco plants to produce a critical chemotherapy drug.",
+    "publishedAt": "2026-12-15T19:30:52.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "archeologists-follow-old-looters-tunnels-to-a-pair-of-unopen",
+    "title": "Archeologists Follow Old Looters’ Tunnels to a Pair of Unopened Mayan Tombs and a Big Discovery",
+    "url": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
+    "source": "Good News Network",
+    "category": "science",
+    "summary": "Archaeologists in Guatemala are getting their first look at a pair of newly discovered and untouched Mayan tombs that could change how they see that ancient civilization’s relationship with the powerful city-state Teoti…",
+    "publishedAt": "2026-12-15T14:30:33.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buri",
+    "title": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
+    "url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
+    "source": "Good News Network",
+    "category": "animals",
+    "summary": "A mother dingo flagged down a motorist to help rescue her pup that was buried alive.",
+    "publishedAt": "2026-12-15T12:38:42.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
     "id": "today-s-cooking-oil-could-become-tomorrow-s-soap",
     "title": "Today’s Cooking Oil Could Become Tomorrow’s Soap",
     "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
@@ -8,6 +98,66 @@
     "summary": "A researcher is developing a process to convert cooking oil into soap, inspired by an oil train derailment disaster.",
     "publishedAt": "2026-12-15T08:00:47.000Z",
     "addedAt": "2026-12-15T08:22:18.011Z"
+  },
+  {
+    "id": "tennessee-mom-gets-new-car-and-a-year-of-rent-after-passing",
+    "title": "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)",
+    "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "What happens when a viral content creator hits the streets in search of a simple act of kindness?",
+    "publishedAt": "2026-12-14T22:58:44.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "squirrel-s-sneak-attack-on-an-owl-wins-2026-comedy-wildlife",
+    "title": "Squirrel’s Sneak Attack on an Owl Wins 2026 Comedy Wildlife Photo Awards (LOOK)",
+    "url": "https://www.goodnewsnetwork.org/244772-2/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "A 7-month-old great horned owl fledgling was knocked from its perch by a squirrel—and a photographer won the Comedy Wildlife Photography Awards for capturing an unbelievable still of the moment.",
+    "publishedAt": "2026-12-14T21:02:41.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "historic-hawaiian-land-once-designated-for-a-luxury-resort-i",
+    "title": "Historic Hawaiian Land Once Designated for a Luxury Resort Is Now a Permanent Preserve",
+    "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
+    "source": "Good News Network",
+    "category": "environment",
+    "summary": "A Hawaiian ridge above Hanalei Bay, formerly planned for a resort, is now a permanent preserve.",
+    "publishedAt": "2026-12-14T17:02:06.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "off-duty-plow-driver-leads-ambulance-carrying-newborn-50-mil",
+    "title": "Off-Duty Plow Driver Leads Ambulance Carrying Newborn 50 Miles Through Idaho Snowstorm (WATCH)",
+    "url": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "An off-duty snowplow driver led an ambulance carrying a newborn through an Idaho snowstorm.",
+    "publishedAt": "2026-12-14T16:30:04.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "one-of-gta6-s-biggest-fans-is-82-and-she-lives-in-a-french-r",
+    "title": "One of GTA6’s Biggest Fans is 82 and She Lives in a French Retirement Home",
+    "url": "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/",
+    "source": "Good News Network",
+    "category": "technology",
+    "summary": "8 months ago, retirement home resident Jacqueline Bogais lost her husband.",
+    "publishedAt": "2026-12-14T14:26:34.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
+  },
+  {
+    "id": "koalas-flourish-in-brisbane-park-again-after-given-a-safe-ha",
+    "title": "Koalas Flourish in Brisbane Park Again, After Given ‘A Safe Habitat with a Few Boys Around’",
+    "url": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/",
+    "source": "Good News Network",
+    "category": "animals",
+    "summary": "A University of Queensland program has successfully expanded koala populations in a Brisbane nature reserve by providing safe habitat.",
+    "publishedAt": "2026-12-14T13:40:55.000Z",
+    "addedAt": "2026-12-16T20:11:15.813Z"
   },
   {
     "id": "why-teachers-are-bringing-food-into-classrooms",
@@ -648,155 +798,5 @@
     "summary": "Scientists on Lake Ontario caught a native fish with rare yellow pigmentation, described by US Fish and Wildlife Service as 'one-in-a-million.'",
     "publishedAt": "2026-12-01T12:30:43.000Z",
     "addedAt": "2026-12-03T13:09:52.006Z"
-  },
-  {
-    "id": "heat-insurance-pays-workers-to-stay-home-when-temperatures-s",
-    "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
-    "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
-    "source": "Reasons to be Cheerful",
-    "category": "society",
-    "summary": "A heat insurance program in Gujarat, India compensates outdoor workers when extreme temperatures make working unsafe.",
-    "publishedAt": "2026-12-01T08:00:51.000Z",
-    "addedAt": "2026-12-02T08:33:51.953Z"
-  },
-  {
-    "id": "service-dog-receives-dogtorate-for-helping-owner-through-uni",
-    "title": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
-    "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
-    "source": "Good News Network",
-    "category": "animals",
-    "summary": "A service dog received a 'dogtorate' for helping its owner complete university.",
-    "publishedAt": "2026-11-30T19:16:36.000Z",
-    "addedAt": "2026-12-03T13:09:52.006Z"
-  },
-  {
-    "id": "london-cabbies-volunteer-to-take-sick-children-on-tour-of-th",
-    "title": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
-    "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "London taxi drivers volunteered to drive 28 children to see the city's Christmas lights during the festive season.",
-    "publishedAt": "2026-11-30T16:30:27.000Z",
-    "addedAt": "2026-12-03T13:09:52.006Z"
-  },
-  {
-    "id": "uber-drivers-are-flocking-to-evs",
-    "title": "Uber Drivers Are Flocking to EVs",
-    "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
-    "source": "Reasons to be Cheerful",
-    "category": "technology",
-    "summary": "More Uber drivers are switching to electric vehicles, potentially reducing emissions from ride-sharing services.",
-    "publishedAt": "2026-11-30T14:58:47.000Z",
-    "addedAt": "2026-11-30T23:56:52.075Z"
-  },
-  {
-    "id": "rubik-s-cube-molecule-promises-shapeshifting-semiconductors",
-    "title": "‘Rubik’s Cube Molecule’ Promises Shapeshifting Semiconductors for Biotechnology",
-    "url": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
-    "source": "Good News Network",
-    "category": "science",
-    "summary": "Canadian scientists discovered a molecule that conducts electricity while remaining flexible like natural tissue, with potential applications in biotechnology.",
-    "publishedAt": "2026-11-30T14:00:20.000Z",
-    "addedAt": "2026-12-03T13:09:52.006Z"
-  },
-  {
-    "id": "hotel-redevelopment-will-spare-iconic-power-plant-on-niagara",
-    "title": "Hotel Redevelopment Will Spare Iconic Power Plant on Niagara Falls from Decay",
-    "url": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
-    "source": "Good News Network",
-    "category": "environment",
-    "summary": "A historic power station at Niagara Falls will be preserved and converted into a luxury hotel instead of left to decay.",
-    "publishedAt": "2026-11-30T12:30:59.000Z",
-    "addedAt": "2026-12-03T13:09:52.006Z"
-  },
-  {
-    "id": "tiny-vibrations-harnessed-inside-airplane-wings-could-dramat",
-    "title": "Tiny Vibrations Harnessed Inside Airplane Wings Could ‘Dramatically’ Cut Fuel Consumption",
-    "url": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "Researchers are developing technology to harness vibrations in airplane wings to significantly reduce fuel consumption during flight.",
-    "publishedAt": "2026-11-29T23:08:14.000Z",
-    "addedAt": "2026-12-03T13:09:52.006Z"
-  },
-  {
-    "id": "iconic-tree-honored-in-gingerbread-version-of-hadrian-s-wall",
-    "title": "Iconic Tree Honored in Gingerbread Version of Hadrian’s Wall Where Sycamore was Felled by Vandals",
-    "url": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "An artsy 71-year-old spent weeks designing, baking, and constructing Hadrian’s Wall out of gingerbread—the exact sweet spot where generations have photographed an iconic sycamore tree.",
-    "publishedAt": "2026-11-29T21:02:45.000Z",
-    "addedAt": "2026-12-03T13:09:52.006Z"
-  },
-  {
-    "id": "shedeur-sanders-pays-for-everyone-s-groceries-waiting-in-lin",
-    "title": "Shedeur Sanders Pays for Everyone’s Groceries Waiting in Line at Cleveland Store for Thanksgiving (WATCH)",
-    "url": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "NFL quarterback Shedeur Sanders paid for all groceries for shoppers in line at a Cleveland store before Thanksgiving.",
-    "publishedAt": "2026-11-29T15:42:22.000Z",
-    "addedAt": "2026-12-03T13:09:52.006Z"
-  },
-  {
-    "id": "worthless-chinese-coins-kept-in-shoebox-sell-for-36k-after-r",
-    "title": "‘Worthless’ Chinese Coins Kept in Shoebox Sell for $36k After Rare Dollar Spotted – ‘The Ultimate Sleeper’",
-    "url": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "A collection of “worthless” Chinese coins kept in a plastic bag and dumped in a shoebox has sold for a staggering $36,000 (£28k) after a bidding war was sparked by an elaborate plumed hat.",
-    "publishedAt": "2026-11-28T18:34:09.000Z",
-    "addedAt": "2026-11-28T18:42:46.342Z"
-  },
-  {
-    "id": "nanoscale-robots-deliver-lifesaving-treatments-to-the-brain",
-    "title": "Nanoscale ‘Robots’ Deliver Lifesaving Treatments to the Brain –Then Biodegrade Afterward",
-    "url": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
-    "source": "Good News Network",
-    "category": "science",
-    "summary": "Researchers developed nanoscale robots that deliver treatments to the brain and safely biodegrade afterward.",
-    "publishedAt": "2026-11-28T16:30:11.000Z",
-    "addedAt": "2026-11-28T18:42:46.342Z"
-  },
-  {
-    "id": "small-town-gets-a-superhero-banana-man-peels-around-on-a-bik",
-    "title": "Small Town Gets a Superhero: ‘Banana Man’ Peels Around on a Bike Leaving Smiles in His Wake",
-    "url": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A Baltimore cyclist known as 'Banana Man' spreads joy by riding around town in a banana costume.",
-    "publishedAt": "2026-11-28T13:19:37.000Z",
-    "addedAt": "2026-11-28T18:42:46.342Z"
-  },
-  {
-    "id": "two-of-world-s-largest-rice-producers-ban-toxic-pesticide-li",
-    "title": "Two of World’s Largest Rice Producers Ban Toxic Pesticide Linked to Suicide",
-    "url": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/",
-    "source": "Good News Network",
-    "category": "society",
-    "summary": "The world's largest and third-largest rice producers banned a toxic pesticide linked to cell damage and suicide.",
-    "publishedAt": "2026-11-27T20:00:43.000Z",
-    "addedAt": "2026-11-28T18:42:46.342Z"
-  },
-  {
-    "id": "asphalt-artworks-are-making-people-drive-more-safely-new-stu",
-    "title": "Asphalt Artworks Are Making People Drive More Safely, New Studies Find",
-    "url": "https://www.goodnewsnetwork.org/asphalt-artworks-seems-to-make-people-drive-more-safely-new-studies-find/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "Studies show colorful pavement art combined with other safety measures reduces unsafe driving at US road intersections.",
-    "publishedAt": "2026-11-27T19:40:42.000Z",
-    "addedAt": "2026-11-27T19:49:47.023Z"
-  },
-  {
-    "id": "vending-machine-lets-anyone-in-the-country-volunteer-to-dist",
-    "title": "Vending Machine Lets Anyone in the Country Volunteer to Distribute Aid to Homeless",
-    "url": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A vending machine dispenses blankets, meals, and supplies to homeless people, allowing anyone in the country to contribute aid.",
-    "publishedAt": "2026-11-27T19:30:37.000Z",
-    "addedAt": "2026-11-27T19:49:47.023Z"
   }
 ]
