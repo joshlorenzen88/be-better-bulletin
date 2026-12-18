@@ -1,5 +1,65 @@
 [
   {
+    "id": "built-by-galileo-the-newly-discovered-words-changing-the-his",
+    "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
+    "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+    "source": "Good News Network",
+    "category": "science",
+    "summary": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual adoption across Europe.",
+    "publishedAt": "2026-12-18T16:30:28.000Z",
+    "addedAt": "2026-12-18T16:38:42.336Z"
+  },
+  {
+    "id": "critically-endangered-crocodile-reintroduction-celebrated-as",
+    "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
+    "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+    "source": "Good News Network",
+    "category": "animals",
+    "summary": "Colombia released 19 adult Orinoco crocodiles into the wild as part of a reintroduction effort for one of the world's most endangered reptiles.",
+    "publishedAt": "2026-12-18T14:00:32.000Z",
+    "addedAt": "2026-12-18T16:38:42.336Z"
+  },
+  {
+    "id": "christmas-lights-were-this-pest-control-boss-chance-to-keep",
+    "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
+    "url": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "A New Jersey pest control business owner pivoted to installing Christmas lights to keep employees earning during the winter off-season.",
+    "publishedAt": "2026-12-18T12:30:50.000Z",
+    "addedAt": "2026-12-18T16:38:42.336Z"
+  },
+  {
+    "id": "she-received-500-000-christmas-cards-as-a-dying-wish-then-li",
+    "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
+    "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+    "source": "Good News Network",
+    "category": "animals",
+    "summary": "In 1960, 9-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards.",
+    "publishedAt": "2026-12-18T11:30:12.000Z",
+    "addedAt": "2026-12-18T16:38:42.336Z"
+  },
+  {
+    "id": "the-traveling-museum-of-palestinian-nature",
+    "title": "The Traveling Museum of Palestinian Nature",
+    "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+    "source": "Reasons to be Cheerful",
+    "category": "environment",
+    "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation.",
+    "publishedAt": "2026-12-18T08:00:27.000Z",
+    "addedAt": "2026-12-18T16:38:42.336Z"
+  },
+  {
+    "id": "key-missing-link-now-connects-belgium-sized-area-of-jaguar-h",
+    "title": "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
+    "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+    "source": "Good News Network",
+    "category": "environment",
+    "summary": "A new 110,000-acre wildlife reserve in Brazil connected an 8.6 million-acre jaguar corridor in the world's largest wetland, protecting over 1,000 jaguars.",
+    "publishedAt": "2026-12-17T19:30:42.000Z",
+    "addedAt": "2026-12-18T16:38:42.336Z"
+  },
+  {
     "id": "meet-the-105-year-old-prom-queen-see-how-her-community-came",
     "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
     "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
@@ -1280,16 +1340,6 @@
     "addedAt": "2026-11-21T17:54:08.603Z"
   },
   {
-    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
-    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
-    "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
-    "publishedAt": "2026-11-20T22:00:41.000Z",
-    "addedAt": "2026-11-22T18:18:59.932Z"
-  },
-  {
     "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-later-hi",
     "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
     "url": "https://www.goodnewsnetwork.org/__trashed-70/",
@@ -1298,6 +1348,16 @@
     "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
     "publishedAt": "2026-11-20T22:00:41.000Z",
     "addedAt": "2026-11-21T17:54:08.603Z"
+  },
+  {
+    "id": "33-kids-wrote-letters-to-a-wounded-veteran-60-years-lat-2",
+    "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+    "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
+    "source": "Good News Network",
+    "category": "community",
+    "summary": "A veteran's son is tracking down 33 schoolchildren who wrote letters to his wounded father in 1967 to thank them six decades later.",
+    "publishedAt": "2026-11-20T22:00:41.000Z",
+    "addedAt": "2026-11-22T18:18:59.932Z"
   },
   {
     "id": "community-steps-up-to-replace-teen-business-owner-s-stolen-l",
@@ -1438,65 +1498,5 @@
     "summary": "Olive ridley sea turtle hatchlings rescued from a storm in California were released into the Pacific Ocean.",
     "publishedAt": "2026-11-17T19:30:43.000Z",
     "addedAt": "2026-11-17T19:39:53.118Z"
-  },
-  {
-    "id": "algeria-returns-kindness-shown-by-kansans-who-welcomed-its-w",
-    "title": "Algeria Returns Kindness Shown by Kansans Who Welcomed its World Cup Team with the Trip of a Lifetime",
-    "url": "https://www.goodnewsnetwork.org/algeria-returns-kindness-shown-by-kansans-who-welcomed-its-world-cup-team-with-the-trip-of-a-lifetime/",
-    "source": "Good News Network",
-    "category": "community",
-    "summary": "Kansas families who hosted Algeria's World Cup team were welcomed back to Algeria with a reciprocal trip of their own.",
-    "publishedAt": "2026-11-17T16:30:41.000Z",
-    "addedAt": "2026-11-17T19:39:53.118Z"
-  },
-  {
-    "id": "warren-buffett-gives-away-5-5-billion-in-thanksgiving-gift-s",
-    "title": "Warren Buffett Gives Away $5.5 Billion in Thanksgiving Gift, Saying Kindness Is Priceless",
-    "url": "https://www.goodnewsnetwork.org/warren-buffett-gives-away-5-5-billion-thanksgiving-gift/",
-    "source": "Good News Network",
-    "category": "society",
-    "summary": "Warren Buffett donated $5.5 billion to charity in his annual Thanksgiving gift.",
-    "publishedAt": "2026-11-17T15:55:24.000Z",
-    "addedAt": "2026-11-17T19:39:53.118Z"
-  },
-  {
-    "id": "largest-electric-bus-fleet-in-new-york-to-serve-bronx-neighb",
-    "title": "Largest Electric Bus Fleet in New York to Serve Bronx Neighborhood Elevated Asthma Rates",
-    "url": "https://www.goodnewsnetwork.org/largest-electric-bus-fleet-in-new-york-to-serve-bronx-neighborhood-riddled-with-asthma/",
-    "source": "Good News Network",
-    "category": "technology",
-    "summary": "New York's largest electric school bus fleet began operating in a South Bronx neighborhood with elevated childhood asthma rates.",
-    "publishedAt": "2026-11-17T14:00:28.000Z",
-    "addedAt": "2026-11-17T19:39:53.118Z"
-  },
-  {
-    "id": "a-waterfall-of-fog-and-lots-of-lighting-these-images-won-the",
-    "title": "A Waterfall of Fog and Lots of Lighting, These Images Won the UK’s Weather Photography Awards",
-    "url": "https://www.goodnewsnetwork.org/a-waterfall-of-fog-and-almighty-storms-these-images-won-the-uks-weather-photography-awards/",
-    "source": "Good News Network",
-    "category": "environment",
-    "summary": "From a waterfall of fog to almighty storms and sunrises, the winners of the 2026 Weather Photographer of the Year competition have been announced.",
-    "publishedAt": "2026-11-17T12:30:18.000Z",
-    "addedAt": "2026-11-17T19:39:53.118Z"
-  },
-  {
-    "id": "the-people-who-became-wildlife",
-    "title": "The People Who Became Wildlife",
-    "url": "https://reasonstobecheerful.world/people-became-wildlife-river-tone/",
-    "source": "Reasons to be Cheerful",
-    "category": "animals",
-    "summary": "What might it be like to be a bird?",
-    "publishedAt": "2026-11-17T08:00:02.000Z",
-    "addedAt": "2026-11-17T19:39:53.118Z"
-  },
-  {
-    "id": "farmer-finds-unknown-seeds-in-his-attic-and-grows-an-ancient",
-    "title": "Farmer Finds Unknown Seeds in His Attic – and Grows an Ancient ‘Miracle’ Grain",
-    "url": "https://www.goodnewsnetwork.org/farmer-finds-unknown-seeds-in-his-attic-and-grows-an-ancient-miracle-grain/",
-    "source": "Good News Network",
-    "category": "animals",
-    "summary": "From the sun-soaked plains of Parma comes the story of an Italian farmer who accidentally brought on a Biblical resurrection with very modern implications for our food system.",
-    "publishedAt": "2026-11-16T19:30:28.000Z",
-    "addedAt": "2026-11-16T20:50:40.958Z"
   }
 ]
